@@ -1,0 +1,8 @@
+{
+  "error": {
+    "message": "Rate limit reached for gpt-6-luna in organization org-XXXX on requests per min (RPM): Limit 5000, Used 5000, Requested 1. Please try again in 12ms.",
+    "type": "requests",
+    "param": null,
+    "code": "rate_limit_exceeded"
+  }
+}

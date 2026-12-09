@@ -1,0 +1,44 @@
+{
+  "name": "@gatekeeper/server",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN ../LICENSE.md",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../.env src/index.ts",
+    "start": "node --env-file-if-exists=../.env src/index.ts",
+    "worker:dev": "node --watch --env-file-if-exists=../.env src/worker.ts",
+    "worker:start": "node --env-file-if-exists=../.env src/worker.ts",
+    "collector:dev": "node --watch --env-file-if-exists=../.env src/collector.ts",
+    "collector:start": "node --env-file-if-exists=../.env src/collector.ts",
+    "migrate": "node --env-file-if-exists=../.env src/migrate.ts",
+    "migrate:new": "node src/new-migration.ts",
+    "roles": "node --env-file-if-exists=../.env src/db-roles.ts",
+    "keygen": "node --env-file-if-exists=../.env src/vault-keygen.ts",
+    "ref:sql": "node src/ref-sql.ts",
+    "smoke": "node --env-file-if-exists=../.env src/smoke.ts",
+    "ingest:smoke": "node --env-file-if-exists=../.env src/ingest-smoke.ts",
+    "actions:smoke": "node --env-file-if-exists=../.env src/cloudflare/actions-smoke.ts",
+    "seed:local": "node --env-file-if-exists=../.env src/seed-local.ts",
+    "ga4:smoke": "node --env-file-if-exists=../.env src/ga4/smoke.ts",
+    "test": "node --env-file-if-exists=../.env --test 'src/**/*.test.ts'",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.1",
+    "@modelcontextprotocol/server": "^2.3.1",
+    "nodemailer": "10.0.13",
+    "pg": "^8.23.1",
+    "pg-boss": "12.38.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.3.1",
+    "@types/node": "^22",
+    "@types/pg": "^8.23.1",
+    "typescript": "^5"
+  }
+}

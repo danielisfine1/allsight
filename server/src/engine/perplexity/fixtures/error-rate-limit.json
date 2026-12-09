@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "rate_limit_exceeded",
+    "message": "Rate limit exceeded: 1 request per second for your tier.",
+    "type": "rate_limit_error"
+  }
+}

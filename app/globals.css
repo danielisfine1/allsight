@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Design tokens: docs/planning/uiux/06-design-system.md §3 (colour), §4 (type),
+   §7 (radius, focus), §10 (token spec). Light and dark are each chosen and
+   validated, not inverted. shadcn's names are kept so its components pick them
+   up; --accent is shadcn's neutral hover wash, the brand colour is --accent-brand. */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-chart-7: var(--chart-7);
+  --color-chart-8: var(--chart-8);
+  --color-chart-context: var(--chart-context);
+  --color-chart-grid: var(--chart-grid);
+  --color-chart-axis: var(--chart-axis);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-accent-brand: var(--accent-brand);
+  --color-accent-brand-wash: var(--accent-brand-wash);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-status-good: var(--status-good);
+  --color-status-warning: var(--status-warning);
+  --color-status-serious: var(--status-serious);
+  --color-status-critical: var(--status-critical);
+  --color-delta-good: var(--delta-good);
+  --color-delta-bad: var(--delta-bad);
+  --color-ai-generated: var(--ai-generated);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Type scale (06 §4): 14 px body and controls, 13 px dense tables, 11 px only
+   for the sidebar's small-caps group labels, 48 px for the one hero figure. */
+@theme {
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 0.875rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.25rem;
+  --text-md: 1rem;
+  --text-md--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 1.875rem;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 2.25rem;
+  --text-hero: 3rem;
+  --text-hero--line-height: 3.25rem;
+  --text-hero--letter-spacing: -0.02em;
+}
+
+:root {
+  /* Warm-stone neutrals, hue 85 (06 §3.1). */
+  --background: oklch(0.985 0.002 85);
+  --foreground: oklch(0.205 0.006 85);
+  --card: oklch(0.998 0.001 85);
+  --card-foreground: oklch(0.205 0.006 85);
+  --popover: oklch(0.998 0.001 85);
+  --popover-foreground: oklch(0.205 0.006 85);
+  /* Primary actions are Verdigris, like the home page's buttons (D29). */
+  --primary: oklch(0.52 0.095 190);
+  --primary-foreground: oklch(0.99 0.004 190);
+  --secondary: oklch(0.962 0.003 85);
+  --secondary-foreground: oklch(0.205 0.006 85);
+  --muted: oklch(0.962 0.003 85);
+  --muted-foreground: oklch(0.53 0.008 85);
+  --ink-secondary: oklch(0.42 0.008 85);
+  --accent: oklch(0.962 0.003 85);
+  --accent-foreground: oklch(0.205 0.006 85);
+  --destructive: oklch(0.53 0.17 28);
+  --border: oklch(0.915 0.004 85);
+  --border-strong: oklch(0.86 0.005 85);
+  /* Control borders pass WCAG 1.4.11 (3.47:1); shadcn's default was ~1.2:1. */
+  --input: oklch(0.63 0.008 85);
+  --ring: oklch(0.52 0.095 190);
+
+  /* Verdigris: what the user did, and focus (06 §2.2). */
+  --accent-brand: oklch(0.52 0.095 190);
+  --accent-brand-wash: oklch(0.955 0.025 190);
+
+  /* Validated categorical palette, fixed order (06 §3.3); chart chrome (§3.4). */
+  --chart-1: #2a78d6;
+  --chart-2: #eb6834;
+  --chart-3: #1baf7a;
+  --chart-4: #eda100;
+  --chart-5: #e87ba4;
+  --chart-6: #008300;
+  --chart-7: #6250d6;
+  --chart-8: #e34948;
+  --chart-context: oklch(0.64 0.006 85);
+  --chart-grid: oklch(0.93 0.004 85);
+  --chart-axis: oklch(0.84 0.005 85);
+
+  /* Status is always icon + label; never a series colour (06 §3.6). */
+  --status-good: #0ca30c;
+  --status-warning: #fab219;
+  --status-serious: #ec835a;
+  --status-critical: #d03b3b;
+  --delta-good: oklch(0.48 0.13 150);
+  --delta-bad: oklch(0.53 0.17 28);
+  /* The one colour provenance may use: AI-generated text blocks (06 §3.7). */
+  --ai-generated: oklch(0.62 0.08 300);
+
+  --radius: 0.5rem;
+
+  --sidebar: oklch(0.985 0.002 85);
+  --sidebar-foreground: oklch(0.205 0.006 85);
+  --sidebar-primary: oklch(0.52 0.095 190);
+  --sidebar-primary-foreground: oklch(0.998 0.001 85);
+  --sidebar-accent: oklch(0.945 0.004 85);
+  --sidebar-accent-foreground: oklch(0.205 0.006 85);
+  --sidebar-border: oklch(0.915 0.004 85);
+  --sidebar-ring: oklch(0.52 0.095 190);
+}
+
+.dark {
+  /* Dark is its own set of steps: no pure black, elevation by lighter surfaces. */
+  --background: oklch(0.18 0.004 85);
+  --foreground: oklch(0.955 0.004 85);
+  --card: oklch(0.215 0.004 85);
+  --card-foreground: oklch(0.955 0.004 85);
+  --popover: oklch(0.235 0.005 85);
+  --popover-foreground: oklch(0.955 0.004 85);
+  --primary: oklch(0.74 0.1 190);
+  --primary-foreground: oklch(0.2 0.03 190);
+  --secondary: oklch(0.255 0.005 85);
+  --secondary-foreground: oklch(0.955 0.004 85);
+  --muted: oklch(0.255 0.005 85);
+  --muted-foreground: oklch(0.68 0.007 85);
+  --ink-secondary: oklch(0.8 0.006 85);
+  --accent: oklch(0.255 0.005 85);
+  --accent-foreground: oklch(0.955 0.004 85);
+  --destructive: oklch(0.72 0.15 28);
+  --border: oklch(0.31 0.005 85);
+  --border-strong: oklch(0.38 0.006 85);
+  --input: oklch(0.52 0.007 85);
+  --ring: oklch(0.74 0.1 190);
+
+  --accent-brand: oklch(0.74 0.1 190);
+  --accent-brand-wash: oklch(0.28 0.04 190);
+
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+  --chart-4: #c98500;
+  --chart-5: #d55181;
+  --chart-6: #008300;
+  --chart-7: #9085e9;
+  --chart-8: #e66767;
+  --chart-context: oklch(0.56 0.006 85);
+  --chart-grid: oklch(0.29 0.005 85);
+  --chart-axis: oklch(0.4 0.006 85);
+
+  --delta-good: oklch(0.74 0.15 150);
+  --delta-bad: oklch(0.72 0.15 28);
+  --ai-generated: oklch(0.66 0.09 300);
+
+  --sidebar: oklch(0.18 0.004 85);
+  --sidebar-foreground: oklch(0.955 0.004 85);
+  --sidebar-primary: oklch(0.74 0.1 190);
+  --sidebar-primary-foreground: oklch(0.18 0.004 85);
+  --sidebar-accent: oklch(0.255 0.005 85);
+  --sidebar-accent-foreground: oklch(0.955 0.004 85);
+  --sidebar-border: oklch(0.31 0.005 85);
+  --sidebar-ring: oklch(0.74 0.1 190);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    /* Sticky top bar + control bar never hide the focused element (WCAG 2.4.11). */
+    scroll-padding-top: 7.5rem;
+  }
+  body {
+    @apply bg-background text-base text-foreground;
+  }
+}
+
+/* The faint 56 px grid behind the home page's hero and the sign-in pages (D29). */
+@utility bg-grid {
+  background-image:
+    linear-gradient(color-mix(in oklch, var(--foreground) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklch, var(--foreground) 5%, transparent) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-position: center top;
+}
+
+/* Focus ring: 2 px Verdigris with a 2 px offset on every interactive element
+   (06 §7). Unlayered on purpose, so it wins over component outline resets. */
+:focus-visible {
+  outline: 2px solid var(--accent-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

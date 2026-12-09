@@ -1,0 +1,26 @@
+{
+  "id": "msg_01SearchRateLimitedFixture",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-5-5",
+  "content": [
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_01RateLimitedFixture",
+      "name": "web_search",
+      "input": { "query": "best project management tools for small agencies" }
+    },
+    {
+      "type": "web_search_tool_result",
+      "tool_use_id": "srvtoolu_01RateLimitedFixture",
+      "content": { "type": "web_search_tool_result_error", "error_code": "too_many_requests" }
+    },
+    {
+      "type": "text",
+      "text": "I couldn't search the web just now. From what I know, Asana and Monday.com are popular with agencies."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 1180, "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0, "output_tokens": 38, "server_tool_use": { "web_search_requests": 0 } }
+}

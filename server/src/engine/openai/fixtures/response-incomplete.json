@@ -1,0 +1,27 @@
+{
+  "id": "resp_1b2c3d4e5f60718293a4b5c6d7e8f9a0",
+  "object": "response",
+  "created_at": 1792404100,
+  "status": "incomplete",
+  "error": null,
+  "incomplete_details": { "reason": "max_output_tokens" },
+  "model": "gpt-6-luna",
+  "output": [
+    { "id": "rs_1b2c3d4e5f60718293a4b5c6d7e8f9a0a0", "type": "reasoning", "summary": [] },
+    {
+      "type": "web_search_call",
+      "id": "ws_1b2c3d4e5f60718293a4b5c6d7e8f9a0a1",
+      "status": "completed",
+      "action": { "type": "search", "sources": [{ "type": "url", "url": "https://www.capterra.com/project-management-software/" }] }
+    }
+  ],
+  "store": false,
+  "tool_choice": "required",
+  "usage": {
+    "input_tokens": 9120,
+    "input_tokens_details": { "cached_tokens": 0 },
+    "output_tokens": 8000,
+    "output_tokens_details": { "reasoning_tokens": 8000 },
+    "total_tokens": 17120
+  }
+}

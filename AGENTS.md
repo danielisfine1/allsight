@@ -1,0 +1,44 @@
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+## Gatekeeper
+
+Read `README.md` first: the layout, how the pieces talk, and every script.
+
+Before feature work, read `docs/planning/DECISIONS.md`: the approved product and architecture decisions (2026-10-19), including rule changes that apply as soon as the code they cover lands. The full plans are in `docs/planning/backend/` and `docs/planning/uiux/`; the design references the product owner wants followed are digested in `docs/reading/`.
+
+Stack: Next.js 16 (App Router) + React 19, TypeScript, Tailwind CSS 4, shadcn/ui (`base-nova` style, on Base UI), Better Auth (email and password), Postgres 18 in Docker, and a separate Node server in `server/`.
+
+Rules:
+
+- `server/` is its own process, not part of Next. The web app reaches it only through `lib/server.ts` (`callServer`), from server code, after checking the session. New server endpoints that act for a user go under `/internal/` and take the `userId` the web app sends.
+- `server/` runs three processes: the api (`src/index.ts`), the worker (`src/worker.ts`) and the collector (`src/collector.ts`). Background work (provider calls, derivations, rollups) is a pg-boss job, never done in a request: enqueue it with `enqueue(tx, …)` (`src/jobs/boss.ts`) inside the transaction that causes it, and make its handler idempotent (running it twice changes nothing). Provider calls happen outside database transactions.
+- The collector is the only public process: it serves `POST /v1/events`, the tracking tag's `POST /v1/tag` and `GET /v1/tag.js`, and `GET /health`, and nothing else (no `/internal` route), only validates, rate-limits and queues (one `ingest.events` job per batch, one `tag.events` job per tag request, `202` once it is durable), and never logs a key, a body or an event. It accepts exactly ingest event v1 (`docs/design/ingest-event-v1.md`) and tag event v1 (`docs/design/tag-event-v1.md`): a change to either contract is its `v2`, never an edit to `v1`. For the tag it also does, in memory only, what keeps people's data out of storage (`server/src/tag/`): the visitor key is an HMAC with a daily salt that never leaves the process, IPs and user agents are never queued, and only AI-referred visits' events are queued (everyone else's page views are counts, sent once a minute as `tag.counts`).
+- People's data in server logs (05 §4.3): a person's IP is truncated (/24, IPv6 /48) and their query trimmed to `utm_*` and referrer to its origin before anything is stored; archive lines from people who didn't come from an AI assistant are never stored; a crawler's full IP is kept in facts only when it is verified. Site ingest keys are stored as a SHA-256 (plus the vault's encrypted copy), shown once.
+- Calls to hosts a user typed (a site for "Verify installation", an FTP server) go through `widgetFetch()` / `ftpConnect()` (`src/providers.ts`), which refuse private and loopback addresses (`src/outbound.ts`).
+- pg-boss's schema changes only by migration (pg-boss's own SQL); the runtime runs `migrate: false` with nothing that needs DDL. New queues go in `QUEUES` (rows, created at startup).
+- The `lib/data` endpoints answer in the UI's types: `server/src/api/contract.ts` is a copy of `lib/data/types.ts`, and `lib/api-data.ts` fails to compile when they differ; change both together. `contract.test.ts` and the section endpoints' tests compile real answers against `lib/data/types.ts` (`server/src/testing/contract.ts`).
+- Every `lib/data` function reads the server. The fixtures (`lib/data/fixtures/`) are for tests and the demo only: at runtime they are reached only through `lib/data/demo.ts`, for a demo site, with `DEMO_DATA=1`. A real site with no data shows its empty state, never a fixture number.
+- Tenant data is read and written only through the server, so row-level security always has its context. The web app's own database use (`lib/db.ts`) is for Better Auth only; for tenant data it calls the typed wrappers in `lib/` (`lib/tenancy.ts`, `lib/pages.ts`).
+- In `server/`, every query on tenant data goes through `server/src/tenant.ts`: `withTenant(userId, target, fn)` for a user's request (it checks membership and role, then sets the RLS context inside the transaction), `inTenant(scope, fn)` for jobs that act for no user. Still filter by `client_id` in the SQL: RLS is the second layer, not the only one.
+- All config lives in the root `.env`, read by the web app, the server and the Postgres container. Document every new variable in `.env.example`. The one exception: the credentials key-encryption key is a file whose path is in `.env` (`CREDENTIALS_KEK_FILE`), never the key itself.
+- Plans and billing stay out of this repository. Anything a plan could limit asks `requireEntitled()` / `entitlements()` (`server/src/entitlements.ts`) in the transaction that does it; never check a plan, price or payment anywhere else.
+- Credentials (provider tokens) go only through `server/src/vault.ts`: encrypted before they reach Postgres, into `vault` tables that only `secrets_rw` can read. Never put a secret in job data, a raw record, an API answer or a log line; log through `server/src/log.ts`.
+- Schema changes are new files in `migrations/` (`npm run db:migrate:new -- <name>`). Never edit one that has been applied.
+- Runtime code connects with rows-only roles: the web app as `DB_APP_USER` (`app_rw`), the api, the worker and the collector as `DB_SERVER_USER` (`app_rw` + `secrets_rw`). Migrations run as the owner (`POSTGRES_USER`). A migration that creates a schema must `grant usage on schema <name> to app_rw` (`vault`: to `secrets_rw` only).
+- Derived data follows the zones (`docs/planning/backend/04` §3): `raw` is append-only (revoke `update, delete` from `app_rw`), raw bodies go to object storage through `server/src/blobs.ts` under `clients/<client_id>/`; `facts` are derived from stored raw by a versioned deriver and replaced per window; dashboards read `rollup` tables only. A producer calls `markDirty()` (`server/src/rollups/dirty.ts`) in the same transaction as its facts; rollups are recomputed whole per window.
+- A monthly-partitioned table gets, in its migration, a DEFAULT partition with the tenant policy and its row in `ops.partitioned_tables`; code calls `ensurePartitions()` (`server/src/partitions.ts`) before writing into a new month.
+- `ref` holds global reference data, read-only for the app: a migration that creates a `ref` table revokes `insert, update, delete` on it from `app_rw`. Its rows come from the TypeScript registries (`server/src/reference.ts`, `crawlers/registry.ts`, `engine/prices.ts`); a registry change is a new migration (`npm run ref:sql -w server` prints the rows; `reference.test.ts` checks them). Tenant tables carry `client_id`, leading their keys, with composite foreign keys `(client_id, …)` to their parents, and RLS enabled **and forced** with the tenant policy (README, Tenancy). `npm run test -w server` fails for any table with a `client_id` and no RLS, and for any tenant table the leak suite doesn't seed rows into (add them to its `before()`).
+- A `SECURITY DEFINER` function is created by a migration (so the owner owns it), sets `search_path = pg_catalog, pg_temp`, schema-qualifies every name, does only what the app needs, and is granted to `app_rw` alone (`revoke all on function … from public`).
+- A URL becomes a page only through `url_norm` (`server/src/url-norm.ts`) and `ensurePage` (`server/src/pages.ts`). Changing a normalization rule means a new version (`url_norm@2`) and a rebuild, never an edit to `url_norm@1`.
+- Better Auth tables are in the `auth` schema with camelCase columns (`auth."user"`, `"userId"`). Plugin schema changes go through a migration (README, Auth), never `npx auth migrate`.
+- `server/` runs `.ts` directly (Node type stripping): `.ts` extensions in relative imports, `import type` for types, no `enum` / `namespace` / parameter properties.
+- UI components come from shadcn: `npx shadcn@latest add <component>` writes them into `components/ui/`. Use those before writing your own.
+- Anything private checks the session where it reads the data (`getSession()` in a page, `auth.api.getSession` in a route handler); a layout's check alone isn't enough.

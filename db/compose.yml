@@ -1,0 +1,40 @@
+# Postgres for Gatekeeper. Every setting comes from the repo-root .env, so
+# run it through the npm scripts: db:up, db:down, db:logs, db:psql, db:backup.
+name: gatekeeper
+
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      # Read by init/10-app-role.sh on first boot.
+      DB_APP_USER: ${DB_APP_USER:?set DB_APP_USER in .env}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:?set DB_APP_PASSWORD in .env}
+      # Read by init/20-server-role.sh on first boot; optional, so an older
+      # .env still starts (npm run db:roles adds the role later).
+      DB_SERVER_USER: ${DB_SERVER_USER:-}
+      DB_SERVER_PASSWORD: ${DB_SERVER_PASSWORD:-}
+      # Every TCP login needs a password, checked with SCRAM-SHA-256, including
+      # from inside the container. Only `docker compose exec` (the unix socket)
+      # gets in without one, and that already needs root on the host.
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    ports:
+      # Keep the bind address 127.0.0.1 on a VPS: Docker's published ports skip
+      # ufw/nftables, so 0.0.0.0 would put Postgres on the public internet.
+      - "${POSTGRES_BIND_ADDRESS:-127.0.0.1}:${POSTGRES_PORT:-5434}:5432"
+    volumes:
+      # postgres:18 keeps its data under /var/lib/postgresql/18/docker.
+      - pgdata:/var/lib/postgresql
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:

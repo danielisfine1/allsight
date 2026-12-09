@@ -1,0 +1,1 @@
+{ "data": null, "errors": [{ "message": "zones ['023e105f4ecef8ad9ca31a8372d0c353'] are not authorized", "path": ["viewer", "zones", "0"], "extensions": { "timestamp": "2026-10-19T06:30:00.195060142Z" } }] }

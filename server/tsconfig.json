@@ -1,0 +1,21 @@
+{
+  // Node runs these files directly (type stripping), so there is no build step:
+  // tsc only type-checks. That means .ts extensions in relative imports and
+  // erasable syntax only (no enum, namespace or constructor parameter properties).
+  "compilerOptions": {
+    "target": "esnext",
+    "lib": ["esnext"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}

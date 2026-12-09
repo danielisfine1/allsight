@@ -1,0 +1,261 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "sessions",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "keyEvents",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "400"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "437"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "474"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "421"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "458"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "405"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "442"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "479"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "426"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "463"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "410"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "447"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "484"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "431"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  }
+ ],
+ "rowCount": 14,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/New_York"
+ },
+ "propertyQuota": {
+  "tokensPerDay": {
+   "consumed": 21,
+   "remaining": 199470
+  },
+  "tokensPerHour": {
+   "consumed": 21,
+   "remaining": 39950
+  },
+  "concurrentRequests": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "serverErrorsPerProjectPerHour": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "potentiallyThresholdedRequestsPerHour": {
+   "consumed": 0,
+   "remaining": 120
+  },
+  "tokensPerProjectPerHour": {
+   "consumed": 21,
+   "remaining": 13979
+  }
+ },
+ "kind": "analyticsData#runReport"
+}

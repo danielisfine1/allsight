@@ -1,0 +1,22 @@
+{
+  "errors": [],
+  "messages": [],
+  "success": true,
+  "result": [
+    {
+      "id": "023e105f4ecef8ad9ca31a8372d0c353",
+      "account": { "id": "01a7362d577a6c3019a474fd6f485823", "name": "Tallyboard Ltd" },
+      "name": "tallyboard.com",
+      "status": "active",
+      "paused": false,
+      "type": "full",
+      "plan": { "id": "0feeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "legacy_id": "free", "name": "Free Website", "price": 0 },
+      "permissions": ["#zone:read", "#analytics:read"],
+      "activated_on": "2026-03-02T09:14:00.12345Z",
+      "created_on": "2026-03-02T09:00:00.12345Z",
+      "modified_on": "2026-10-01T10:00:00.12345Z",
+      "name_servers": ["bob.ns.cloudflare.com", "lola.ns.cloudflare.com"]
+    }
+  ],
+  "result_info": { "count": 1, "page": 1, "per_page": 1, "total_count": 2, "total_pages": 2 }
+}

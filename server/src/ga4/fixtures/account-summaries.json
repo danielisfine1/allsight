@@ -1,0 +1,36 @@
+{
+ "accountSummaries": [
+  {
+   "name": "accountSummaries/246813579",
+   "account": "accounts/246813579",
+   "displayName": "Tallyboard Ltd",
+   "propertySummaries": [
+    {
+     "property": "properties/312345678",
+     "displayName": "Tallyboard website",
+     "propertyType": "PROPERTY_TYPE_ORDINARY",
+     "parent": "accounts/246813579"
+    },
+    {
+     "property": "properties/398765432",
+     "displayName": "Tallyboard app (staging)",
+     "propertyType": "PROPERTY_TYPE_ORDINARY",
+     "parent": "accounts/246813579"
+    }
+   ]
+  },
+  {
+   "name": "accountSummaries/135792468",
+   "account": "accounts/135792468",
+   "displayName": "Another client",
+   "propertySummaries": [
+    {
+     "property": "properties/377777777",
+     "displayName": "Northwind Coffee",
+     "propertyType": "PROPERTY_TYPE_ORDINARY",
+     "parent": "accounts/135792468"
+    }
+   ]
+  }
+ ]
+}

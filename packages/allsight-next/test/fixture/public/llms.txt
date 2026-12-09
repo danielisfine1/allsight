@@ -1,0 +1,5 @@
+# Fixture
+
+> The AllSight integration fixture.
+
+- [About](https://fixture.example/about)

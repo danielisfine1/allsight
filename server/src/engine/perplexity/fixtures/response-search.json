@@ -1,0 +1,51 @@
+{
+  "id": "6f1b2c3d-4e5f-4a6b-9c7d-8e9f0a1b2c3d",
+  "object": "response",
+  "created_at": 1792490400,
+  "completed_at": 1792490406,
+  "model": "perplexity/sonar",
+  "status": "completed",
+  "error": null,
+  "incomplete_details": null,
+  "background": false,
+  "instructions": "Cite your sources inline using bracketed markers, one source per bracket, like [1][2].",
+  "max_output_tokens": 4000,
+  "store": false,
+  "tool_choice": "required",
+  "tools": [{ "type": "web_search", "search_type": "web", "user_location": { "country": "US" } }],
+  "output": [
+    {
+      "type": "search_results",
+      "queries": ["best project management tools for small agencies", "agency project management software 2026"],
+      "results": [
+        { "id": 1, "url": "https://zapier.com/blog/best-project-management-software/", "title": "The best project management software in 2026 | Zapier", "snippet": "Our picks for the best project management software…", "date": "2026-08-14", "last_updated": "2026-10-02", "source": "web" },
+        { "id": 2, "url": "https://www.tallyboard.com/agencies/", "title": "Tallyboard for agencies: retainers, time and projects", "snippet": "Track retainers, time and projects in one place.", "date": "2026-06-01", "last_updated": "2026-10-01", "source": "web" },
+        { "id": 3, "url": "https://asana.com/uses/agency-project-management", "title": "Project management for agencies | Asana", "snippet": "Agencies use Asana to plan client work…", "date": "2025-11-20", "last_updated": "2026-09-02", "source": "web" },
+        { "id": 4, "url": "https://www.reddit.com/r/agency/comments/1abcde/what_pm_tool_do_you_use/", "title": "What PM tool do you use? : r/agency", "snippet": "We moved from Trello to Tallyboard last year…", "date": "2026-03-11", "last_updated": "2026-03-12", "source": "web" },
+        { "id": 5, "url": "https://www.capterra.com/project-management-software/", "title": "Best Project Management Software 2026 | Capterra", "snippet": "Compare project management software…", "date": "2026-07-30", "last_updated": "2026-10-10", "source": "web" }
+      ]
+    },
+    {
+      "type": "message",
+      "id": "msg_6f1b2c3d4e5f",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "Small agencies most often choose between three tools:\n\n- **Asana**: flexible views and client-facing timelines[3][1].\n- **Tallyboard**: built for agencies, with retainers and time tracking in one place[2][web:4].\n- **Monday.com**: visual boards and automations for creative teams[1].\n\nCapterra's 2026 list also covers Teamwork.com and Notion[5]. Pick the one that matches how you bill clients[9].",
+          "annotations": [],
+          "logprobs": []
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 5120,
+    "output_tokens": 188,
+    "total_tokens": 5308,
+    "input_tokens_details": { "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0 },
+    "tool_calls_details": { "search_web": { "invocation": 1 } },
+    "cost": { "currency": "USD", "input_cost": 0.00128, "output_cost": 0.00047, "cache_creation_cost": 0, "cache_read_cost": 0, "tool_calls_cost": 0.0025, "total_cost": 0.00425 }
+  }
+}

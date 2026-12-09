@@ -1,0 +1,25 @@
+{
+  "data": {
+    "viewer": {
+      "zones": [
+        {
+          "httpRequestsAdaptiveGroups": [
+            {
+              "count": 9,
+              "avg": { "sampleInterval": 1 },
+              "confidence": { "count": { "estimate": 9, "lower": 9, "upper": 9, "sampleSize": 9 } },
+              "dimensions": { "date": "2026-10-18", "clientRequestHTTPHost": "tallyboard.com", "clientRequestPath": "/pricing", "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)", "edgeResponseStatus": 403 }
+            },
+            {
+              "count": 4,
+              "avg": { "sampleInterval": 1 },
+              "confidence": { "count": { "estimate": 4, "lower": 4, "upper": 4, "sampleSize": 4 } },
+              "dimensions": { "date": "2026-10-18", "clientRequestHTTPHost": "tallyboard.com", "clientRequestPath": "/pricing", "userAgent": "MyGPTBotClone/0.1", "edgeResponseStatus": 200 }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "errors": null
+}

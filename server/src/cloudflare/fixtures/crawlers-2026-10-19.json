@@ -1,0 +1,19 @@
+{
+  "data": {
+    "viewer": {
+      "zones": [
+        {
+          "httpRequestsAdaptiveGroups": [
+            {
+              "count": 3,
+              "avg": { "sampleInterval": 1 },
+              "confidence": { "count": { "estimate": 3, "lower": 3, "upper": 3, "sampleSize": 3 } },
+              "dimensions": { "date": "2026-10-19", "clientRequestHTTPHost": "www.tallyboard.com", "clientRequestPath": "/agencies/", "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot", "edgeResponseStatus": 200 }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "errors": null
+}

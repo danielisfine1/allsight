@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="as-icon-title">
+  <title id="as-icon-title">AllSight</title>
+  <style>
+    .ink { fill: #1c1b19; stroke: #1c1b19; }
+    .pupil { fill: #007a75; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #f2f1ee; stroke: #f2f1ee; }
+      .pupil { fill: #52bfb9; }
+    }
+  </style>
+  <path class="ink" d="M10 32A23.13 23.13 0 0 1 54 32" fill="none" style="fill:none" stroke-width="6" stroke-linecap="round"/>
+  <circle class="ink" cx="32" cy="36.5" r="12"/>
+  <circle class="pupil" cx="32" cy="36.5" r="4.6"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 64" role="img" aria-labelledby="lockup-dark-title">
+  <title id="lockup-dark-title">AllSight</title>
+  <g transform="translate(4 8) scale(0.75)">
+  <path fill="#f2f1ee" fill-rule="evenodd" d="M58 32A26 26 0 1 1 6 32A26 26 0 1 1 58 32Z M6 32A38.8 38.8 0 0 1 58 32A38.8 38.8 0 0 1 6 32Z"/>
+  <circle fill="#f2f1ee" cx="32" cy="32" r="7.5"/>
+  <circle fill="#52bfb9" cx="32" cy="32" r="3.2"/>
+  </g>
+  <text x="64" y="32" dy="0.35em" fill="#f2f1ee" font-family="Geist, Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6">All<tspan fill="#52bfb9">Sight</tspan></text>
+</svg>

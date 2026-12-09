@@ -1,0 +1,2437 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  },
+  {
+   "name": "landingPage"
+  },
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "sessionMedium"
+  },
+  {
+   "name": "sessionDefaultChannelGroup"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "sessions",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "engagedSessions",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "keyEvents",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "10"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "6"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "7"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "10"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "8"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "0"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "(not set)"
+    },
+    {
+     "value": "kimi.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "perplexity.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "/"
+    },
+    {
+     "value": "gemini.google.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "AI Assistant"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "/pricing"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "/blog/ai-search"
+    },
+    {
+     "value": "claude.ai"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "Referral"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  }
+ ],
+ "rowCount": 79,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/New_York"
+ },
+ "propertyQuota": {
+  "tokensPerDay": {
+   "consumed": 21,
+   "remaining": 199470
+  },
+  "tokensPerHour": {
+   "consumed": 21,
+   "remaining": 39950
+  },
+  "concurrentRequests": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "serverErrorsPerProjectPerHour": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "potentiallyThresholdedRequestsPerHour": {
+   "consumed": 0,
+   "remaining": 120
+  },
+  "tokensPerProjectPerHour": {
+   "consumed": 21,
+   "remaining": 13979
+  }
+ },
+ "kind": "analyticsData#runReport"
+}

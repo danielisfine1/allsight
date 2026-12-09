@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "insufficient_quota",
+    "message": "You have insufficient credits. Add credits to your API account to continue.",
+    "type": "invalid_request_error"
+  }
+}

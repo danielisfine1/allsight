@@ -1,0 +1,96 @@
+# AllSight on a server: Postgres and the app, both read the repo-root .env.
+# Postgres is reachable only by the app (no published port); the web app and
+# the collector (POST /v1/events) are published on 127.0.0.1 for the host's
+# reverse proxy (Caddy), which routes /v1/events to the collector (README).
+#   docker compose -f deploy/compose.yml --env-file .env up -d --build
+name: allsight
+
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      DB_APP_USER: ${DB_APP_USER:?set DB_APP_USER in .env}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:?set DB_APP_PASSWORD in .env}
+      # Read by init/20-server-role.sh on first boot (deploy/start.sh also
+      # runs `npm run roles -w server` on every start, for older volumes).
+      DB_SERVER_USER: ${DB_SERVER_USER:?set DB_SERVER_USER in .env}
+      DB_SERVER_PASSWORD: ${DB_SERVER_PASSWORD:?set DB_SERVER_PASSWORD in .env}
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ../db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    # Same file as --env-file, so both containers agree on the passwords.
+    env_file: ${ALLSIGHT_ENV_FILE:-../.env}
+    environment:
+      # Inside the compose network, whatever .env says for local development.
+      POSTGRES_HOST: db
+      POSTGRES_PORT: "5432"
+      SERVER_HOST: 127.0.0.1
+      # The server listens on every interface inside the container so the host
+      # can publish it for /mcp; compose publishes it on 127.0.0.1 only, and
+      # the reverse proxy forwards only /mcp (README, MCP).
+      SERVER_LISTEN_HOST: 0.0.0.0
+      PORT: "3000"
+      # The collector listens on every interface inside the container;
+      # compose publishes it on 127.0.0.1 only. Behind Caddy: one proxy hop.
+      COLLECTOR_HOST: 0.0.0.0
+      COLLECTOR_PORT: "4550"
+      COLLECTOR_PROXY_HOPS: ${COLLECTOR_PROXY_HOPS:-1}
+      # The credentials key: a host directory, outside .env and the checkout.
+      CREDENTIALS_KEK_FILE: /run/allsight-kek/credentials.kek
+      BLOB_DRIVER: fs
+      BLOB_DIR: /var/lib/allsight/blobs
+    volumes:
+      - ${KEK_DIR:-/etc/allsight}:/run/allsight-kek
+      - blobs:/var/lib/allsight/blobs
+      # An entitlements module from outside the checkout (ALLSIGHT_ENTITLEMENTS=/opt/allsight-entitlements/<file>).
+      - ${ENTITLEMENTS_DIR:-./entitlements}:/opt/allsight-entitlements:ro
+    ports:
+      - "127.0.0.1:${WEB_BIND_PORT:-3460}:3000"
+      - "127.0.0.1:${COLLECTOR_BIND_PORT:-3461}:4550"
+      - "127.0.0.1:${SERVER_BIND_PORT:-3462}:4050"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # The headless browser the worker renders watched pages with (AI Readiness,
+  # D21; server/src/sitefetch/render.ts). Opt-in: COMPOSE_PROFILES=renderer in
+  # .env, and RENDERER_URL=http://renderer:9222. Its own container, so a page
+  # it renders can't reach the app's loopback ports, with its own memory cap
+  # (one page at a time: 60–250 MB). The worker refuses every request a page
+  # makes to a non-public address. The image runs Chrome without its sandbox,
+  # so the container is the boundary: read-only, no capabilities, no new
+  # privileges, no published port. Bump the tag with Chrome's stable releases.
+  renderer:
+    image: chromedp/headless-shell:156.0.8078.36
+    profiles: ["renderer"]
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    shm_size: 256m
+    expose:
+      - "9222"
+
+volumes:
+  pgdata:
+  blobs:

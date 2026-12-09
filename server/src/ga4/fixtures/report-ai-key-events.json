@@ -1,0 +1,476 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  },
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "sessionDefaultChannelGroup"
+  },
+  {
+   "name": "eventName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "keyEvents",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "generate_lead"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "copilot.microsoft.com"
+    },
+    {
+     "value": "Referral"
+    },
+    {
+     "value": "purchase"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  }
+ ],
+ "rowCount": 20,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/New_York"
+ },
+ "propertyQuota": {
+  "tokensPerDay": {
+   "consumed": 21,
+   "remaining": 199470
+  },
+  "tokensPerHour": {
+   "consumed": 21,
+   "remaining": 39950
+  },
+  "concurrentRequests": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "serverErrorsPerProjectPerHour": {
+   "consumed": 0,
+   "remaining": 10
+  },
+  "potentiallyThresholdedRequestsPerHour": {
+   "consumed": 0,
+   "remaining": 120
+  },
+  "tokensPerProjectPerHour": {
+   "consumed": 21,
+   "remaining": 13979
+  }
+ },
+ "kind": "analyticsData#runReport"
+}

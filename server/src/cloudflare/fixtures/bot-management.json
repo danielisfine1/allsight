@@ -1,0 +1,13 @@
+{
+  "result": {
+    "ai_bots_protection": "disabled",
+    "crawler_protection": "disabled",
+    "enable_js": true,
+    "fight_mode": false,
+    "is_robots_txt_managed": false,
+    "using_latest_model": true
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

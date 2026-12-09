@@ -1,0 +1,15 @@
+{
+  "id": "msg_01SonnetNoSearchFixture",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-5-5",
+  "content": [
+    {
+      "type": "text",
+      "text": "Agencies most often shortlist Asana, Monday.com and Teamwork.com: Asana for flexible views, Monday.com for visual boards, and Teamwork.com for client billing."
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": { "input_tokens": 2104, "cache_creation_input_tokens": 0, "cache_read_input_tokens": 0, "output_tokens": 61 }
+}

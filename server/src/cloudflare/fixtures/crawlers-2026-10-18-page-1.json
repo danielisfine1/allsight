@@ -1,0 +1,31 @@
+{
+  "data": {
+    "viewer": {
+      "zones": [
+        {
+          "httpRequestsAdaptiveGroups": [
+            {
+              "count": 412,
+              "avg": { "sampleInterval": 1 },
+              "confidence": { "count": { "estimate": 412, "lower": 412, "upper": 412, "sampleSize": 412 } },
+              "dimensions": { "date": "2026-10-18", "clientRequestHTTPHost": "tallyboard.com", "clientRequestPath": "/", "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Googlebot/2.1; +http://www.google.com/bot.html) Chrome/141.0.7390.122 Safari/537.36", "edgeResponseStatus": 200 }
+            },
+            {
+              "count": 230,
+              "avg": { "sampleInterval": 10 },
+              "confidence": { "count": { "estimate": 230, "lower": 152.4, "upper": 307.6, "sampleSize": 23 } },
+              "dimensions": { "date": "2026-10-18", "clientRequestHTTPHost": "tallyboard.com", "clientRequestPath": "/", "userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.122 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)", "edgeResponseStatus": 200 }
+            },
+            {
+              "count": 57,
+              "avg": { "sampleInterval": 1 },
+              "confidence": { "count": { "estimate": 57, "lower": 57, "upper": 57, "sampleSize": 57 } },
+              "dimensions": { "date": "2026-10-18", "clientRequestHTTPHost": "tallyboard.com", "clientRequestPath": "/agencies/", "userAgent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot", "edgeResponseStatus": 200 }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "errors": null
+}

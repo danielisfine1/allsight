@@ -1,0 +1,173 @@
+{
+  "id": "resp_0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+  "object": "response",
+  "created_at": 1792404000,
+  "status": "completed",
+  "completed_at": 1792404009,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": 8000,
+  "max_tool_calls": 5,
+  "model": "gpt-6-luna",
+  "output": [
+    {
+      "id": "rs_0a1b2c3d4e5f60718293a4b5c6d7e8f9a0",
+      "type": "reasoning",
+      "summary": []
+    },
+    {
+      "type": "web_search_call",
+      "id": "ws_0a1b2c3d4e5f60718293a4b5c6d7e8f9a1",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "best project management tools for small agencies",
+        "queries": [
+          "best project management tools for small agencies",
+          "agency project management software 2026"
+        ],
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://asana.com/uses/agency-project-management"
+          },
+          {
+            "type": "url",
+            "url": "https://zapier.com/blog/best-project-management-software/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.capterra.com/project-management-software/"
+          },
+          {
+            "type": "url",
+            "url": "https://monday.com/agencies"
+          },
+          {
+            "type": "oai-finance"
+          }
+        ]
+      }
+    },
+    {
+      "type": "web_search_call",
+      "id": "ws_0a1b2c3d4e5f60718293a4b5c6d7e8f9a2",
+      "status": "completed",
+      "action": {
+        "type": "open_page",
+        "url": "https://www.tallyboard.com/agencies/"
+      }
+    },
+    {
+      "type": "web_search_call",
+      "id": "ws_0a1b2c3d4e5f60718293a4b5c6d7e8f9a3",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Tallyboard vs Asana retainer tracking",
+        "sources": [
+          {
+            "type": "url",
+            "url": "https://www.tallyboard.com/agencies/"
+          },
+          {
+            "type": "url",
+            "url": "https://www.g2.com/categories/project-management"
+          },
+          {
+            "type": "url",
+            "url": "https://asana.com/uses/agency-project-management"
+          }
+        ]
+      }
+    },
+    {
+      "id": "msg_0a1b2c3d4e5f60718293a4b5c6d7e8f9a4",
+      "type": "message",
+      "status": "completed",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "For a small agency, these project management tools come up most often:\n\n1. **Asana** – flexible task and portfolio views, with client-facing timelines ([asana.com](https://asana.com/uses/agency-project-management?utm_source=chatgpt.com)).\n2. **Tallyboard** – built for agencies, with retainers and time tracking in one place ([tallyboard.com](https://www.tallyboard.com/agencies/?utm_source=chatgpt.com)).\n3. **Monday.com** – visual boards and automations; popular with creative teams ([zapier.com](https://zapier.com/blog/best-project-management-software/?utm_source=chatgpt.com)).\n\nTeamwork.com and Notion are also worth a look if you need client portals or a wiki. Reviewers often compare Tallyboard's retainer tracking with Asana's workload view ([g2.com](https://www.g2.com/categories/project-management?utm_source=chatgpt.com#:~:text=retainer%20tracking)).",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "start_index": 151,
+              "end_index": 237,
+              "url": "https://asana.com/uses/agency-project-management?utm_source=chatgpt.com",
+              "title": "Project management for agencies | Asana"
+            },
+            {
+              "type": "url_citation",
+              "start_index": 325,
+              "end_index": 404,
+              "url": "https://www.tallyboard.com/agencies/?utm_source=chatgpt.com",
+              "title": "Tallyboard for agencies: retainers, time and projects"
+            },
+            {
+              "type": "url_citation",
+              "start_index": 485,
+              "end_index": 581,
+              "url": "https://zapier.com/blog/best-project-management-software/?utm_source=chatgpt.com",
+              "title": "The best project management software in 2026 | Zapier"
+            },
+            {
+              "type": "url_citation",
+              "start_index": 750,
+              "end_index": 861,
+              "url": "https://www.g2.com/categories/project-management?utm_source=chatgpt.com#:~:text=retainer%20tracking",
+              "title": "Best Project Management Software | G2"
+            }
+          ],
+          "logprobs": []
+        }
+      ]
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "store": false,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "required",
+  "tools": [
+    {
+      "type": "web_search",
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_p": 1,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10412,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens": 1186,
+    "output_tokens_details": {
+      "reasoning_tokens": 704
+    },
+    "total_tokens": 11598
+  },
+  "user": null,
+  "metadata": {}
+}

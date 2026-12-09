@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^api/widget/json/(get|post)/allsight-collector$ api.php [L]

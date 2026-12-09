@@ -1,0 +1,38 @@
+{
+  "name": "@allsight/next",
+  "version": "0.1.0",
+  "description": "Sends a Next.js app's AI crawler and AI-referred requests to AllSight, from proxy.ts or middleware.ts.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.18"
+  },
+  "peerDependencies": {
+    "next": ">=14"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "node --import ./test/resolve.mjs --test 'src/**/*.test.ts'",
+    "test:integration": "node --import ./test/resolve.mjs test/integration.ts",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}

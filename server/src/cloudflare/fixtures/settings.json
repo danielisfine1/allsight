@@ -1,0 +1,21 @@
+{
+  "data": {
+    "viewer": {
+      "zones": [
+        {
+          "settings": {
+            "httpRequestsAdaptiveGroups": {
+              "enabled": true,
+              "notOlderThan": 2678400,
+              "maxDuration": 2592000,
+              "maxPageSize": 10000,
+              "maxNumberOfFields": 30,
+              "availableFields": ["count", "avg_sampleInterval", "dimensions_date", "dimensions_datetimeHour", "dimensions_clientRequestHTTPHost", "dimensions_clientRequestPath", "dimensions_userAgent", "dimensions_edgeResponseStatus"]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "errors": null
+}
