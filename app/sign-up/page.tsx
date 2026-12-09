@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AuthForm } from "@/components/auth-form";
 import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { getSession } from "@/lib/auth";
-import { AuthShell } from "@/components/marketing/auth-shell";
+import { AuthShell } from "@/components/shell/auth-shell";
 
 export const metadata: Metadata = { title: "Create an account" };
 

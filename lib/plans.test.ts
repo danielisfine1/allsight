@@ -1,4 +1,4 @@
-// The home page's prices and its "where your $99 goes" breakdown (lib/plans.ts).
+// The plans' prices and its "where your $99 goes" breakdown (lib/plans.ts).
 
 import assert from "node:assert/strict";
 import { test } from "node:test";

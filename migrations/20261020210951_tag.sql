@@ -1,6 +1,6 @@
 -- tag
 --
--- AllSight's JavaScript tag (D5 beta, W5-H; docs/design/tag-event-v1.md):
+-- AllSight's JavaScript tag (D5 beta, W5-H; docs/planning/design/tag-event-v1.md):
 -- one <script> line on a client's site records people arriving from AI
 -- assistants, their page views and the key events the site marks. The tag
 -- stores nothing on the device; the collector hashes each visitor with a

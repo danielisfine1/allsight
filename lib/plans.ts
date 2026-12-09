@@ -1,5 +1,5 @@
-// The plans allsight.io sells (D29): read by the home page today, and by
-// billing when it lands. Self-hosted copies show none of this.
+// The plans allsight.io sells (D29), shown on the billing page when a billing
+// service is connected (BILLING_URL). Self-hosted copies show none of this.
 //
 // AI costs are measured: the providers' list prices (checked 2026-12-02)
 // applied to real runs' token and search use (ChatGPT over 500 production

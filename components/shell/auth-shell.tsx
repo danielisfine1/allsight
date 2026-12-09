@@ -2,8 +2,8 @@ import Link from "next/link";
 import { LogoMark } from "@/components/shell/logo";
 
 // The frame of the pages people see before they're in the app (sign-in,
-// sign-up, invitations, the self-hosted home): the home page's grid and logo
-// (D29), with the page's own card in the middle.
+// sign-up, invitations): a grid and the logo, with the page's own card in
+// the middle.
 export function AuthShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex flex-1 flex-col bg-background bg-grid">

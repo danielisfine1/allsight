@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { AuthForm } from "@/components/auth-form";
 import { getSession } from "@/lib/auth";
-import { AuthShell } from "@/components/marketing/auth-shell";
+import { AuthShell } from "@/components/shell/auth-shell";
 
 export const metadata: Metadata = { title: "Sign in" };
 

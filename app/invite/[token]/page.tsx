@@ -9,7 +9,7 @@ import { getSession } from "@/lib/auth";
 import { getInvitation } from "@/lib/data/admin";
 import type { InvitationPreview } from "@/lib/data/types";
 import { formatDate } from "@/lib/format";
-import { AuthShell } from "@/components/marketing/auth-shell";
+import { AuthShell } from "@/components/shell/auth-shell";
 
 export const metadata: Metadata = { title: "Invitation" };
 

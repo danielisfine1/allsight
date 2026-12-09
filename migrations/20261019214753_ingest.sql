@@ -2,7 +2,7 @@
 --
 -- The public collector (D16 condition 1, D20, D23): client sites send their
 -- AI crawler and AI-referred requests as ingest events v1
--- (docs/design/ingest-event-v1.md), authenticated by a per-site
+-- (docs/planning/design/ingest-event-v1.md), authenticated by a per-site
 -- ingest key. The collector only validates and queues; the worker stores
 -- each event as received (raw), derives typed rows (facts) and marks the
 -- days it touched dirty for the rollups, source 'logs' (measured).
